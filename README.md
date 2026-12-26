@@ -1,5 +1,9 @@
 # TLS Sentinel
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_App-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tls-security-monitor.vercel.app)
+
+**Live Demo:** [https://tls-security-monitor.vercel.app](https://tls-security-monitor.vercel.app)
+
 Portfolio-ready SSL/TLS certificate and HTTP security header monitor. Built with Next.js App Router, TypeScript, and Tailwind CSS. No API keys or database required.
 
 ## What it does
