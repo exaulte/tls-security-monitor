@@ -1,10 +1,8 @@
 # TLS Sentinel
 
-[![Live Demo](https://img.shields.io/badge/Live_Demo-Open_App-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tls-security-monitor.vercel.app)
-
 **Live Demo:** [https://tls-security-monitor.vercel.app](https://tls-security-monitor.vercel.app)
 
-Portfolio-ready SSL/TLS certificate and HTTP security header monitor. Built with Next.js App Router, TypeScript, and Tailwind CSS. No API keys or database required.
+SSL/TLS certificate and HTTP security header monitor. Built with Next.js App Router, TypeScript, and Tailwind CSS. No API keys or database required.
 
 ## What it does
 
@@ -81,11 +79,3 @@ npm test
 npm run lint
 npm run build
 ```
-
-## Deploy on Vercel
-
-1. Push this repository to GitHub.
-2. Import the project in Vercel. The default Next.js settings are enough.
-3. No environment variables are required.
-
-The scan route uses the Node.js runtime because it opens TLS sockets. Keep `maxDuration` in mind on serverless plans if you scan several domains in one request.
